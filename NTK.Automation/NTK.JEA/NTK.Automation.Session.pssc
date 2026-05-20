@@ -1,0 +1,28 @@
+@{
+    SchemaVersion = '2.0.0.0'
+    GUID = 'd2d2e3e3-f4f4-4a4a-9b9b-abcdef123456'
+    Author = 'Mads Hatlem'
+    CompanyName = 'NordTek Solutions'
+    Description = 'JEA session for NTK.Automation'
+
+    SessionType = 'RestrictedRemoteServer'
+
+    ModulesToImport = @(
+        'NTK.Users',
+        'NTK.Groups',
+        'NTK.Licensing',
+        'NTK.Reporting',
+        'NTK.Logging'
+    )
+
+    RunAsVirtualAccount = $true
+    RunAsVirtualAccountGroups = @('Administratorer')
+
+    RoleDefinitions = @{
+        'Helpdesk' = @{
+            RoleCapabilities = 'NTK.Automation.Role'
+        }
+    }
+
+    TranscriptDirectory = 'C:\NTK-Automation\JEA-Logs'
+}

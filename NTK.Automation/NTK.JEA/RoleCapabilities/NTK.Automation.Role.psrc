@@ -1,0 +1,32 @@
+@{
+    GUID = 'c1a1b1c1-d2d2-4e4e-8f8f-123456789abc'
+    Author = 'Mads Hatlem'
+    CompanyName = 'NordTek Solutions'
+    Description = 'JEA rolle for NTK.Automation'
+
+    VisibleFunctions = @(
+        'New-NTKUser',
+        'Disable-NTKUser',
+        'Get-NTKUser',
+
+        'Add-NTKUserToGroup',
+        'Remove-NTKUserFromGroup',
+        'Get-NTKGroup',
+
+        'Set-NTKLicense',
+        'Remove-NTKLicense',
+        'Get-NTKLicenseReport',
+
+        'Get-NTKInactiveUsers',
+        'Get-NTKLicenseUsage',
+        'Export-NTKReport'
+    )
+
+    VisibleCmdlets = @(
+        'Get-Date',
+        'Select-Object',
+        'Where-Object'
+    )
+
+    VisibleAliases = @()
+}
